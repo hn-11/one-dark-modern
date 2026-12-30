@@ -184,7 +184,7 @@ The same bar keeps `scmGraph`'s color-blind-safe palette, the charts, and
 the merge and diff state colors on their defaults.
 
 The 2026 accent remap clears the bar. Upstream's teal collides with the
-syntax cyan `#56B6C2`, so the 13-color accent family is recolored to
+syntax cyan `#56B6C2`, so the 15-color accent family is recolored to
 `#528BFF`, guarded by a hue-band scan in CI.
 
 ## 9. Mistakes we corrected
