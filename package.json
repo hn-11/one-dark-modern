@@ -20,10 +20,10 @@
     "oracle": "node scripts/oracle.ts"
   },
   "devDependencies": {
-    "@types/node": "^26.6.4",
-    "typescript": "^7.0.2",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
     "vscode-oniguruma": "^2.0.1",
-    "vscode-textmate": "^9.3.2"
+    "vscode-textmate": "^9.4.1"
   },
   "engines": {
     "vscode": "^1.90.0",
